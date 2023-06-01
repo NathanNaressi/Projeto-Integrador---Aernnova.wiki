@@ -20,5 +20,10 @@ Como observado no vídeo, vimos a eficiência do produto ao pintar 10 colares em
 Após testar a ideia, o grupo percebeu que, de fato, o instrumento de pintura idealizado torna o processo extremamente objetivo e simples, além de mais preciso que o método utilizado pela Aernnova (pincel). 
 
 
-
+## FERRAMENTAS UTILIZADAS
+- Manômetro
+- Mangueiras de ar comprimido
+- Chapa de alumínio
+- Rebites
+- Tinta (Primer)
 
