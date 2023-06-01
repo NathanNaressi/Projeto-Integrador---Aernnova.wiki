@@ -18,7 +18,7 @@ Seus filtros devem ser trocados sempre que se encontrarem saturados (entupidos),
 
 A segunda solução encontrada seria adaptar um cone ou coletor usado em furadeiras na ponta do aerógrafo. Com essa adaptação, seria possível diminuir ainda mais a pequena névoa produzida pelo aerógrafo, evitando riscos para o pintor. A ideia foi baseada em um coletor de pó para furadeiras:
 
-![image](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/assets/61609188/99ae52d3-e18d-4eaf-82be-35068c592d3e)
+![image](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/assets/61609188/540aa375-3fae-4627-8561-f4aa13730f27)
 
 Valor médio: entre R$13,27 (Confermata) e R$33,61 (Magalu).
 
