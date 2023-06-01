@@ -15,7 +15,7 @@ https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/assets/61609188/6
 
 Como observado no vídeo, vimos a eficiência do produto ao pintar 10 colares em torno de 20 segundos.
 
-![image](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/assets/61609188/40bea6e2-b26a-4ca2-9242-b057dcfa50a2)
+![image](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/assets/61609188/c03f92f4-46eb-4def-98f2-bf8a1c86ed28)
 
 Após testar a ideia, o grupo percebeu que, de fato, o instrumento de pintura idealizado torna o processo extremamente objetivo e simples, além de mais preciso que o método utilizado pela Aernnova (pincel). 
 
