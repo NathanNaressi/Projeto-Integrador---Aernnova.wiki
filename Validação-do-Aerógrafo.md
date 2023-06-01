@@ -20,6 +20,9 @@ Como observado no vídeo, vimos a eficiência do produto ao pintar 10 colares em
 Após testar a ideia, o grupo percebeu que, de fato, o instrumento de pintura idealizado torna o processo extremamente objetivo e simples, além de mais preciso que o método utilizado pela Aernnova (pincel). 
 
 
+### Para mais fotos e vídeos basta acessar a pasta na página inicial ou [Clicar neste link para  ser redirecionado](https://github.com/NathanNaressi/Projeto-Integrador---Aernnova/tree/main/Teste%20do%20Aerografo)
+
+
 ## FERRAMENTAS UTILIZADAS
 - Manômetro
 - Mangueiras de ar comprimido
